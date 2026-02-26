@@ -12,7 +12,7 @@ const instrument = [
 ]
 
 const filterInstruments = (instruCat) => {
-    const instruments = (instruCat === "all" ? instrument :
+    const instruments = (instruCat === "all" ? instrument:
                     instrument.filter(({category}) => category === instruCat))
     const instruFinal = instruments.map(({name, price}) => `<div class="instrument"><span class="name">${name}</span><span class="price">${price}</span></div>`)
         return instruFinal.join("")
